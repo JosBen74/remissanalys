@@ -1,0 +1,417 @@
+{
+  "perspektiv": [
+    {
+      "perspektiv_namn": "Regional utveckling",
+      "kategori": "primär",
+      "beskrivning": "Bedömning av hur förslaget påverkar regional tillväxt, näringslivsutveckling, infrastruktur och utjämning av regionala skillnader inom länet.",
+      "indikatorer": [
+        "Koppling till regionala utvecklingsplaner",
+        "Påverkan på arbetsmarknad och kompetensförsörjning",
+        "Infrastrukturkonsekvenser",
+        "Demografiska effekter",
+        "Regional konkurrenskraft"
+      ],
+      "verksamhetsområden": ["Regional tillväxt och infrastrukturplanering", "Hållbar samhällsplanering och boende"],
+      "relevans_nivå": "Alltid"
+    },
+    {
+      "perspektiv_namn": "Juridiska aspekter",
+      "kategori": "primär",
+      "beskrivning": "Analys av rättslig grund, kompetensfördelning mellan myndigheter, förhållande till befintlig lagstiftning och juridisk tillämpbarhet.",
+      "indikatorer": [
+        "Författningsenlighet",
+        "Kompetensfördelning stat-region-kommun",
+        "Tillämpningsproblem",
+        "Behov av kompletterande författningsändringar",
+        "Rättssäkerhet"
+      ],
+      "verksamhetsområden": ["Övrig förvaltning och trafikföreskrifter"],
+      "relevans_nivå": "Alltid"
+    },
+    {
+      "perspektiv_namn": "Civilt försvar",
+      "kategori": "primär",
+      "beskrivning": "Bedömning av förslagets konsekvenser för samhällets krishantering, beredskap och resiliens enligt totalförsvarsperspektiv.",
+      "indikatorer": [
+        "Påverkan på kritisk infrastruktur",
+        "Beredskapsaspekter",
+        "Sårbarhetsanalys",
+        "Koppling till totalförsvaret",
+        "Samhällsviktig verksamhet",
+        "Motståndskraft och robusthet"
+      ],
+      "verksamhetsområden": ["Samhällsskydd och beredskap"],
+      "relevans_nivå": "Alltid"
+    },
+    {
+      "perspektiv_namn": "Demokrati",
+      "kategori": "primär",
+      "beskrivning": "Analys av påverkan på demokratiska processer, medborgerligt inflytande, transparens och rättssäkerhet.",
+      "indikatorer": [
+        "Medborgarinflytande och delaktighet",
+        "Transparens i beslutsprocesser",
+        "Rättssäkerhet",
+        "Maktfördelning",
+        "Demokratiska processer"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m.", "Övrig förvaltning och trafikföreskrifter"],
+      "relevans_nivå": "Alltid"
+    },
+    {
+      "perspektiv_namn": "Miljöpåverkan",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av direkta och indirekta miljöeffekter enligt miljömålssystemet.",
+      "indikatorer": [
+        "Klimatpåverkan",
+        "Biologisk mångfald",
+        "Resurshushållning",
+        "Miljökvalitetsnormer",
+        "Miljömål"
+      ],
+      "verksamhetsområden": ["Naturvård och miljöskydd", "Energi och klimat"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Barnperspektiv",
+      "kategori": "sekundär",
+      "beskrivning": "Analys enligt FN:s barnkonvention – barnets bästa som utgångspunkt.",
+      "indikatorer": [
+        "Direkta effekter för barn",
+        "Barnets rätt att komma till tals",
+        "Långsiktig påverkan på barnets utveckling",
+        "Likabehandling av barn"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m."],
+      "relevans_nivå": "Ibland"
+    },
+    {
+      "perspektiv_namn": "Jämställdhet",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av könsperspektivet och jämställdhetseffekter.",
+      "indikatorer": [
+        "Fördelning av resurser mellan könen",
+        "Påverkan på makt och inflytande",
+        "Könsstereotyper",
+        "Intersektionalitet"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m."],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Integration",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av påverkan på integration, mångfald och inkludering i samhället.",
+      "indikatorer": [
+        "Tillgänglighet för nyanlända",
+        "Inkludering av minoritetsgrupper",
+        "Språklig tillgänglighet",
+        "Kulturell mångfald"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m."],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Kulturmiljö",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av konsekvenser för kulturarv, bebyggelse och historiska värden.",
+      "indikatorer": [
+        "Påverkan på skyddade byggnader/miljöer",
+        "Kulturhistoriska värden",
+        "Traditionella näringar",
+        "Immateriellt kulturarv",
+        "Riksintressen för kulturmiljö"
+      ],
+      "verksamhetsområden": ["Kulturmiljö"],
+      "relevans_nivå": "Ibland"
+    },
+    {
+      "perspektiv_namn": "Folkhälsa",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av hälsoeffekter på befolkningen.",
+      "indikatorer": [
+        "Fysisk och psykisk hälsa",
+        "Levnadsvanor",
+        "Hälsoklyftor",
+        "Tillgång till vård"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m."],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Tillgänglighet",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av funktionshindersperspektiv och universell utformning.",
+      "indikatorer": [
+        "Fysisk tillgänglighet",
+        "Digital tillgänglighet",
+        "Kognitiv tillgänglighet",
+        "Likvärdighet"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m.", "Hållbar samhällsplanering och boende"],
+      "relevans_nivå": "Ibland"
+    },
+    {
+      "perspektiv_namn": "Landsbygdsutveckling",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av specifika konsekvenser för landsbygd och glesbygd.",
+      "indikatorer": [
+        "Service och infrastruktur",
+        "Näringslivsmöjligheter",
+        "Befolkningsutveckling",
+        "Digital infrastruktur"
+      ],
+      "verksamhetsområden": ["Areella näringar", "Regional tillväxt och infrastrukturplanering"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Energiförsörjning och elektrifiering",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av påverkan på energiförsörjning, elsystem och elektrifieringsmål. Kritiskt område för Västra Götaland med prognostiserat tredubblat elbehov till 2045.",
+      "indikatorer": [
+        "Påverkan på elproduktion och elförbrukning",
+        "Vindkraft (land och hav)",
+        "Solcellsetableringar",
+        "Elnätskapacitet",
+        "Energiberedskap",
+        "Klimatomställning",
+        "Effektgap och effektbalans"
+      ],
+      "verksamhetsområden": ["Energi och klimat", "Regional tillväxt och infrastrukturplanering"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Infrastrukturutveckling",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av konsekvenser för infrastruktur med särskilt fokus på järnväg och väg. Västsverige ligger långt efter andra storstadsregioner i infrastrukturutveckling.",
+      "indikatorer": [
+        "Järnvägsutveckling",
+        "Vägnät och tillgänglighet",
+        "Transporteffektivitet",
+        "Infrastruktursamordning",
+        "Digital infrastruktur"
+      ],
+      "verksamhetsområden": ["Regional tillväxt och infrastrukturplanering", "Hållbar samhällsplanning och boende"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Vattenmiljö och vattenförvaltning",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av påverkan på vattenmiljö, vattenförvaltning och omprövning av vattenkraft. Länsstyrelsen är Vattenmyndigheten Västerhavet.",
+      "indikatorer": [
+        "Vattenkvalitet och vattenmiljö",
+        "Vattenförvaltning",
+        "Omprövning av vattenkraft",
+        "Marina miljöer",
+        "Limniska miljöer",
+        "Natura 2000"
+      ],
+      "verksamhetsområden": ["Naturvård och miljöskydd"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Livsmedelssäkerhet och djurskydd",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av konsekvenser för livsmedelssäkerhet, djurskydd och primärproduktion.",
+      "indikatorer": [
+        "Livsmedelssäkerhet",
+        "Livsmedelsproduktion",
+        "Djurskydd och djurvälfärd",
+        "Smittskydd",
+        "Livsmedelsförsörjningsberedskap"
+      ],
+      "verksamhetsområden": ["Livsmedelskontroll, djurskydd och veterinära frågor", "Areella näringar"],
+      "relevans_nivå": "Ibland"
+    },
+    {
+      "perspektiv_namn": "Jordbruk och areella näringar",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av påverkan på jordbruk, skogsbruk, fiske och vattenbruk.",
+      "indikatorer": [
+        "Jordbruk och lantbruk",
+        "Fiske och vattenbruk",
+        "Skogsbruk",
+        "EU-jordbruksstöd",
+        "Landsbygdsutveckling"
+      ],
+      "verksamhetsområden": ["Areella näringar"],
+      "relevans_nivå": "Ibland"
+    },
+    {
+      "perspektiv_namn": "Bostadsförsörjning",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av konsekvenser för bostadsförsörjning och bebyggelseutveckling.",
+      "indikatorer": [
+        "Bostadsbyggande",
+        "Bostadsförsörjning",
+        "Hållbar bebyggelseutveckling",
+        "God bebyggd miljö",
+        "Transporteffektivitet"
+      ],
+      "verksamhetsområden": ["Hållbar samhällsplanering och boende"],
+      "relevans_nivå": "Ibland"
+    },
+    {
+      "perspektiv_namn": "Samhällsplanering och markanvändning",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av påverkan på samhällsplanering, markanvändning och detaljplanering.",
+      "indikatorer": [
+        "Fysisk planering",
+        "Markanvändning",
+        "Detaljplaner",
+        "Områdesbestämmelser",
+        "Regional fysisk planering"
+      ],
+      "verksamhetsområden": ["Hållbar samhällsplanering och boende"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Viltförvaltning",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av konsekvenser för viltförvaltning, jakt och rovdjursförvaltning.",
+      "indikatorer": [
+        "Rovdjursförvaltning",
+        "Älgförvaltning",
+        "Licensjakt och skyddsjakt",
+        "Vilt-människa-konflikter",
+        "Balansering tamdjur och rovdjur"
+      ],
+      "verksamhetsområden": ["Övrig förvaltning och trafikföreskrifter"],
+      "relevans_nivå": "Sällan"
+    },
+    {
+      "perspektiv_namn": "Integritetsskydd",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av påverkan på personlig integritet, dataskydd och behandling av personuppgifter enligt GDPR och annan integritetslagstiftning.",
+      "indikatorer": [
+        "Behandling av personuppgifter",
+        "GDPR-efterlevnad",
+        "Dataskydd och informationssäkerhet",
+        "Personlig integritet",
+        "Registerföring och lagring",
+        "Rätt till insyn och radering"
+      ],
+      "verksamhetsområden": ["Övrig förvaltning och trafikföreskrifter"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Personer med funktionsnedsättning",
+      "kategori": "sekundär",
+      "beskrivning": "Analys enligt funktionshinderspolitiska mål om jämlikhet, delaktighet och tillgänglighet för personer med funktionsnedsättning.",
+      "indikatorer": [
+        "Tillgänglighet och användbarhet",
+        "Delaktighet och inkludering",
+        "Självständighet och valfrihet",
+        "Jämlikhet i levnadsvillkor",
+        "Hjälpmedel och stöd",
+        "Diskrimineringsskydd"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m.", "Hållbar samhällsplanering och boende"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Korruption och intern kontroll",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av risker för korruption, felaktiga utbetalningar, mutor och otillbörlig påverkan samt behovet av intern kontroll.",
+      "indikatorer": [
+        "Korruptionsrisker",
+        "Risker för felaktiga utbetalningar",
+        "Intern kontroll och revision",
+        "Transparens och spårbarhet",
+        "Jäv och intressekonflikter",
+        "Visselblåsarskydd"
+      ],
+      "verksamhetsområden": ["Övrig förvaltning och trafikföreskrifter", "Samhällsskydd och beredskap"],
+      "relevans_nivå": "Ibland"
+    },
+    {
+      "perspektiv_namn": "Digitaliseringsperspektiv",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av möjligheter och konsekvenser för digitalisering, e-förvaltning och digital omställning i offentlig sektor.",
+      "indikatorer": [
+        "Digital utveckling och innovation",
+        "E-förvaltning och digitala tjänster",
+        "Automatisering och AI",
+        "Digital infrastruktur",
+        "Digital kompetens",
+        "Digitalt utanförskap",
+        "Cybersäkerhet"
+      ],
+      "verksamhetsområden": ["Övrig förvaltning och trafikföreskrifter", "Regional tillväxt och infrastrukturplanering"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Effektivitet i staten",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av påverkan på resurseffektivitet, kvalitet och produktivitet i offentlig förvaltning och statlig verksamhet.",
+      "indikatorer": [
+        "Resurseffektivitet",
+        "Administrativ börda",
+        "Kvalitet i offentlig service",
+        "Kostnadseffektivitet",
+        "Samordningsvinster",
+        "Regelförenkling"
+      ],
+      "verksamhetsområden": ["Övrig förvaltning och trafikföreskrifter"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Utanförskap",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av påverkan på socialt utanförskap, utsatthet och marginalisering av särskilt utsatta grupper i samhället.",
+      "indikatorer": [
+        "Socioekonomisk utsatthet",
+        "Arbetslöshet och utanförskap",
+        "Hemlöshet och bostadslöshet",
+        "Ekonomiskt bistånd",
+        "Social isolering",
+        "Utanförskap bland unga"
+      ],
+      "verksamhetsområden": ["Folkhälsa, jämställdhet, integration m.m.", "Regional tillväxt och infrastrukturplanering"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "Företagande och konkurrens",
+      "kategori": "sekundär",
+      "beskrivning": "Bedömning av påverkan på företagande, näringslivsutveckling, konkurrensförhållanden och företagsklimat.",
+      "indikatorer": [
+        "Företagsklimat och företagsvillkor",
+        "Konkurrensförhållanden",
+        "Regelkostnader för företag",
+        "Marknadstillträde",
+        "Småföretagens situation",
+        "Tillståndsprocesser och handläggningstider"
+      ],
+      "verksamhetsområden": ["Regional tillväxt och infrastrukturplanering", "Övrig förvaltning och trafikföreskrifter"],
+      "relevans_nivå": "Ofta"
+    },
+    {
+      "perspektiv_namn": "EU-rätten",
+      "kategori": "sekundär",
+      "beskrivning": "Analys av förhållandet till EU-rätt, implementering av EU-direktiv och förordningar samt konsekvenser för Sveriges EU-medlemskap.",
+      "indikatorer": [
+        "Implementering av EU-direktiv",
+        "Förhållande till EU-förordningar",
+        "EU-rättslig grund",
+        "Subsidiaritetsprincipen",
+        "Proportionalitetsprincipen",
+        "Gold-plating och överimplementering",
+        "Samordning med EU-regelverk"
+      ],
+      "verksamhetsområden": ["Övrig förvaltning och trafikföreskrifter"],
+      "relevans_nivå": "Ofta"
+    }
+  ],
+  "metadata": {
+    "version": "3.0",
+    "datum": "2025-11-30",
+    "beskrivning": "Utökad perspektivkatalog som kombinerar ursprungliga perspektiv med verksamhetsområde-specifika perspektiv (baserat på Årsredovisning 2024) samt ESV:s obligatoriska perspektiv enligt Förordning 2024:183 om konsekvensutredningar",
+    "antal_perspektiv": 28,
+    "antal_primära": 4,
+    "antal_sekundära": 24,
+    "källor": [
+      "Länsstyrelsens Årsredovisning 2024",
+      "ESV Forum - Konsekvensutredning (Förordning 2024:183)",
+      "Kommittéförordning (1998:1474)"
+    ]
+  }
+}

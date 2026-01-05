@@ -1,0 +1,251 @@
+{
+  "verksamhetsområden": [
+    {
+      "namn": "Övrig förvaltning och trafikföreskrifter",
+      "beskrivning": "Regional valmyndighet, viltförvaltning, trafikföreskrifter, civilrättsliga uppgifter, lönegaranti och tillsyn av bevakningsföretag.",
+      "kärnuppgifter": [
+        "Regional valmyndighet (val, folkomröstningar)",
+        "Viltförvaltning (licensjakt, skyddsjakt, älgförvaltning)",
+        "Trafikföreskrifter (lokala vägtrafikföreskrifter, sjötrafikföreskrifter)",
+        "Civilrättsliga uppgifter (vigselförrättare, överförmyndare, stiftelser)",
+        "Lönegaranti vid konkurser",
+        "Tillsyn av bevakningsföretag och penningtvätt"
+      ],
+      "nyckelord": {
+        "högprioritet": ["viltförvaltning", "varg", "älg", "rovdjur", "trafikföreskrifter", "penningtvätt"],
+        "medel": ["val", "folkomröstning", "lönegaranti", "konkurs", "bevakningsföretag"],
+        "låg": ["vigsel", "överförmyndare", "stiftelse"]
+      },
+      "nyckelord_vikt": 0.3,
+      "prioritet": "Låg"
+    },
+    {
+      "namn": "Livsmedelskontroll, djurskydd och veterinära frågor",
+      "beskrivning": "Livsmedelskontroll i primärproduktion, djurskyddskontroll, smittskydd och veterinär beredskap.",
+      "kärnuppgifter": [
+        "Livsmedelskontroll i primärproduktion",
+        "Djurskyddskontroll (lantbruksdjur och sällskapsdjur)",
+        "Smittskydd och hälsoövervakning",
+        "Tillsyn av djurhälsopersonal",
+        "Animaliska biprodukter (ABP)"
+      ],
+      "nyckelord": {
+        "högprioritet": ["livsmedelssäkerhet", "djurskydd", "djurvälfärd", "smittskydd"],
+        "medel": ["livsmedelsproduktion", "veterinär", "primärproduktion"],
+        "låg": ["sällskapsdjur", "djurhälsopersonal"]
+      },
+      "nyckelord_vikt": 0.7,
+      "prioritet": "Medelhög"
+    },
+    {
+      "namn": "Regional tillväxt och infrastrukturplanering",
+      "beskrivning": "Samordna regional tillväxt, infrastrukturplanering och näringslivsutveckling.",
+      "kärnuppgifter": [
+        "Samordna regional tillväxt och utveckling",
+        "Infrastrukturplanering (järnväg, väg)",
+        "Fördela bidrag för strategiska utvecklingssatsningar",
+        "Näringslivsutveckling och kompetensförsörjning",
+        "Arbetsmarknadsintegration för utrikes födda"
+      ],
+      "nyckelord": {
+        "högprioritet": ["järnväg", "infrastruktur", "elektrifiering", "regional planering"],
+        "medel": ["regional utveckling", "tillväxt", "näringsliv", "kompetensförsörjning"],
+        "låg": ["arbetsmarknadsintegration"]
+      },
+      "nyckelord_vikt": 1.0,
+      "prioritet": "Hög"
+    },
+    {
+      "namn": "Hållbar samhällsplanering och boende",
+      "beskrivning": "Samordna statliga planeringsunderlag, bostadsbyggande och samhällsbyggnadsprocess.",
+      "kärnuppgifter": [
+        "Samordna statliga planeringsunderlag för kommunal planering",
+        "Tidig dialog för ökat bostadsbyggande",
+        "Digital samhällsbyggnadsprocess",
+        "Prövning av detaljplaner och områdesbestämmelser",
+        "Ledningsdragningar och nätkoncessioner"
+      ],
+      "nyckelord": {
+        "högprioritet": ["samhällsplanering", "bostadsförsörjning"],
+        "medel": ["detaljplan", "områdesbestämmelser", "markanvändning", "bebyggelse"],
+        "låg": ["radon", "bostadsbidrag"]
+      },
+      "nyckelord_vikt": 0.7,
+      "prioritet": "Medelhög"
+    },
+    {
+      "namn": "Energi och klimat",
+      "beskrivning": "Leda regional energi- och klimatpolitik, energiplanering och klimatanpassning.",
+      "kärnuppgifter": [
+        "Leda och samordna regional energi- och klimatpolitik",
+        "Regional energiplanering och elektrifiering",
+        "Klimatklivet (klimatinvesteringsbidrag)",
+        "Klimatanpassning",
+        "Energimål och klimatmål"
+      ],
+      "nyckelord": {
+        "högprioritet": ["elektrifiering", "energiförsörjning", "elnät", "vindkraft", "solceller", "klimatomställning", "klimatmål"],
+        "medel": ["energiplanering", "klimatanpassning", "klimatklivet"],
+        "låg": ["energimål"]
+      },
+      "nyckelord_vikt": 1.0,
+      "prioritet": "Hög"
+    },
+    {
+      "namn": "Kulturmiljö",
+      "beskrivning": "Tillsyn och vård av kulturmiljöer, byggnadsminnen och riksintressen.",
+      "kärnuppgifter": [
+        "Tillsyn och tillstånd enligt kulturmiljölagen",
+        "Prövning av kulturmiljöbidrag",
+        "Vård av byggnadsminnen och kulturmiljöer",
+        "Riksintressen för kulturmiljö",
+        "Civil beredskap för kulturegendom"
+      ],
+      "nyckelord": {
+        "högprioritet": [],
+        "medel": ["kulturmiljö", "byggnadsminne", "riksintresse"],
+        "låg": ["fornlämning", "arkeologi", "kulturlandskap"]
+      },
+      "nyckelord_vikt": 0.3,
+      "prioritet": "Låg"
+    },
+    {
+      "namn": "Samhällsskydd och beredskap",
+      "beskrivning": "Civilområdesansvar, krisberedskap och samhällsskydd.",
+      "kärnuppgifter": [
+        "Civilområdesansvar (Västra civilområdet: VG + Halland)",
+        "Krisberedskap och kontinuitetshantering",
+        "Sevesotillsyn (allvarliga kemikalieolyckor)",
+        "Räddningstjänstsamordning",
+        "Informationssäkerhet",
+        "Värdlandsstöd (Nato)"
+      ],
+      "nyckelord": {
+        "högprioritet": ["totalförsvar", "krisberedskap", "civilområde"],
+        "medel": ["samhällsviktig verksamhet", "säkerhet", "beredskap", "robusthet"],
+        "låg": ["räddningstjänst", "seveso"]
+      },
+      "nyckelord_vikt": 1.0,
+      "prioritet": "Hög"
+    },
+    {
+      "namn": "Naturvård och miljöskydd",
+      "beskrivning": "Miljömålsarbete, områdesskydd, miljöprövning och vattenförvaltning.",
+      "kärnuppgifter": [
+        "Miljömålsarbete och miljöövervakning",
+        "Områdesskydd (naturreservat, Natura 2000)",
+        "Artskydd och förvaltningsplaner",
+        "Miljöprövning och tillstånd",
+        "Vattenförvaltning (Vattenmyndigheten Västerhavet)",
+        "Omprövning av vattenkraft",
+        "Förorenade områden inkl. PFAS"
+      ],
+      "nyckelord": {
+        "högprioritet": ["klimatmål", "miljömål", "vattenförvaltning", "vattenkraft"],
+        "medel": ["naturvård", "miljöskydd", "biologisk mångfald", "artskydd"],
+        "låg": ["naturreservat", "PFAS"]
+      },
+      "nyckelord_vikt": 1.0,
+      "prioritet": "Hög"
+    },
+    {
+      "namn": "Areella näringar",
+      "beskrivning": "Landsbygdsutveckling, jordbruksstöd, fiskeförvaltning och skogliga frågor.",
+      "kärnuppgifter": [
+        "Landsbygdsutveckling och landsbygdsprogram",
+        "EU-jordbruksstöd (administration och kontroll)",
+        "Fiskeförvaltning och fisketillsyn",
+        "Greppa Näringen (rådgivning)",
+        "Vattenbruk",
+        "Skogliga frågor",
+        "Livsmedelsförsörjningsberedskap"
+      ],
+      "nyckelord": {
+        "högprioritet": [],
+        "medel": ["jordbruk", "lantbruk", "fiske", "vattenbruk", "skogsbruk", "landsbygdsutveckling"],
+        "låg": ["EU-stöd", "livsmedelsförsörjning"]
+      },
+      "nyckelord_vikt": 0.7,
+      "prioritet": "Medelhög"
+    },
+    {
+      "namn": "Folkhälsa, jämställdhet, integration m.m.",
+      "beskrivning": "ANDTS, jämställdhet, integration och brottsförebyggande arbete.",
+      "kärnuppgifter": [
+        "ANDTS (alkohol, narkotika, dopning, tobak, spel)",
+        "Jämställdhetsintegrering",
+        "Mäns våld mot kvinnor",
+        "Mänskliga rättigheter (barnets rättigheter, funktionshinder, minoriteter)",
+        "Integration och mottagande av nyanlända",
+        "Brottsförebyggande arbete"
+      ],
+      "nyckelord": {
+        "högprioritet": [],
+        "medel": ["jämställdhet", "integration", "folkhälsa"],
+        "låg": ["alkohol", "tobak", "spel", "mänskliga rättigheter"]
+      },
+      "nyckelord_vikt": 0.7,
+      "prioritet": "Medelhög"
+    }
+  ],
+  "strategiska_prioriteringar": [
+    {
+      "namn": "Grön omställning",
+      "beskrivning": "Elektrifiering och energiomställning, klimatomställning för regional tillväxt, förnybar energi och biologisk mångfald.",
+      "fokusområden": [
+        "Elektrifiering och energiomställning",
+        "Klimatomställning för regional tillväxt",
+        "Förnybar energi (vind, sol)",
+        "Biologisk mångfald",
+        "Social hållbarhet"
+      ],
+      "konkreta_insatser": [
+        "Rådet för industrins omställning",
+        "ACCEL (elnätskapacitet)",
+        "Klimat 2030",
+        "Havsbaserad vindkraft",
+        "Regional handlingsplan för elektrifiering"
+      ]
+    },
+    {
+      "namn": "Civilt försvar",
+      "beskrivning": "Totalförsvar och robusthet, krisberedskap, civilområdesansvar och värdlandsstöd.",
+      "fokusområden": [
+        "Totalförsvar och robusthet",
+        "Krisberedskap",
+        "Civilområdesansvar",
+        "Kontinuitetsplanering",
+        "Värdlandsstöd"
+      ],
+      "konkreta_insatser": [
+        "Krigsstab etablerad",
+        "Civilområdeskansli (11 medarbetare)",
+        "Nato-integration",
+        "Övningar (HRLTÖ m.fl.)",
+        "Beredskapsplanering"
+      ]
+    },
+    {
+      "namn": "Demokrati",
+      "beskrivning": "Klarspråk och tillgänglighet, delaktighet och transparens, mänskliga rättigheter och jämställdhet.",
+      "fokusområden": [
+        "Klarspråk och tillgänglighet",
+        "Delaktighet och transparens",
+        "Mänskliga rättigheter",
+        "Jämställdhet"
+      ],
+      "konkreta_insatser": [
+        "West Pride",
+        "Samling för demokrati",
+        "Jämställt Västra Götaland 2024-2027",
+        "Informationsverige.se"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "datum": "2025-11-30",
+    "källa": "Årsredovisning 2024, Länsstyrelsen Västra Götalands län",
+    "beskrivning": "Verksamhetsområden och strategiska prioriteringar för Länsstyrelsen Västra Götaland"
+  }
+}
